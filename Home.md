@@ -8,5 +8,5 @@ Systém bude evidovat seznam uživatelů a sportovních aktivit, které uživate
 * záznam sportovní aktivity (čas, vzdálenost, doba trvání...)
 
 ## Ďalšie stránky wiki
-* [Členovia]()
+* [Členovia](https://github.com/mcamak/Sport-Activities-Evidence-System/wiki/Members)
 * [Postup]()
