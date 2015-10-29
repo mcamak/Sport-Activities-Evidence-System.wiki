@@ -9,4 +9,4 @@ Systém bude evidovat seznam uživatelů a sportovních aktivit, které uživate
 
 ## Ďalšie stránky wiki
 * [Členovia](https://github.com/mcamak/Sport-Activities-Evidence-System/wiki/Members)
-* [UML diagramy]()
+* [UML diagramy](https://github.com/mcamak/Sport-Activities-Evidence-System/wiki/UML-diagrams)
